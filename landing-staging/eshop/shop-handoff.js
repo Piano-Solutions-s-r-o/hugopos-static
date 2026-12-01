@@ -16,6 +16,9 @@
     'network_install_service'
   ];
   var CASE_VARIANTS = ['red_impulse', 'mint_current', 'sage_calm', 'sun_spark', 'lagoon_breeze', 'electric_blue', 'midnight_black'];
+  // HUGO-2599 — a handoff that names no (or an unknown) colour gets the colour the shop
+  // offers by default; pinned equal to shop-data's DEFAULT_CASE_VARIANT by a test.
+  var DEFAULT_CASE_VARIANT = 'sun_spark';
   var DELIVERY_METHODS = ['dpd', 'pickup'];
 
   function deliveryMethod(value) {
@@ -23,7 +26,7 @@
   }
 
   function serializeCartHandoff(lines, caseVariant, extraCaseVariant, selectedDeliveryMethod) {
-    var allowedVariant = CASE_VARIANTS.includes(caseVariant) ? caseVariant : 'red_impulse';
+    var allowedVariant = CASE_VARIANTS.includes(caseVariant) ? caseVariant : DEFAULT_CASE_VARIANT;
     var allowedExtraVariant = CASE_VARIANTS.includes(extraCaseVariant) ? extraCaseVariant : allowedVariant;
     var seen = {};
     var safeCart = (Array.isArray(lines) ? lines : []).filter(function (line) {
@@ -58,7 +61,7 @@
         seen[line.id] = true;
         safeCart.push({ id: line.id, qty: qty });
       }
-      var caseVariant = CASE_VARIANTS.includes(parsed.caseVariant) ? parsed.caseVariant : 'red_impulse';
+      var caseVariant = CASE_VARIANTS.includes(parsed.caseVariant) ? parsed.caseVariant : DEFAULT_CASE_VARIANT;
       var extraCaseVariant = CASE_VARIANTS.includes(parsed.extraCaseVariant) ? parsed.extraCaseVariant : caseVariant;
       return {
         caseVariant: caseVariant,
@@ -73,6 +76,7 @@
 
   var api = {
     CART_IDS: CART_IDS,
+    DEFAULT_CASE_VARIANT: DEFAULT_CASE_VARIANT,
     deliveryMethod: deliveryMethod,
     parseCartHandoff: parseCartHandoff,
     serializeCartHandoff: serializeCartHandoff
