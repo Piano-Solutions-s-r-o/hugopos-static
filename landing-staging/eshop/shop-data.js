@@ -11,13 +11,14 @@
   var TERMINAL_IMAGE = '../assets/eshop/case-sun-spark.jpg';
   var ASSET_ROOT = '../assets/eshop/';
   var caseVariants = [
-    { id: 'red_impulse', color: '#d93645', image: 'case-red-impulse.jpg', names: { cs: 'Rudý impuls', en: 'Red Impulse' } },
-    { id: 'mint_current', color: '#16b89d', image: 'case-mint-current.jpg', names: { cs: 'Mátový proud', en: 'Mint Current' } },
-    { id: 'sage_calm', color: '#58ad63', image: 'case-sage-calm.jpg', names: { cs: 'Šalvějový klid', en: 'Sage Calm' } },
-    { id: 'sun_spark', color: '#f2ca28', image: 'case-sun-spark.jpg', names: { cs: 'Luční med', en: 'Meadow Honey' } },
-    { id: 'lagoon_breeze', color: '#22a9cf', image: 'case-lagoon-breeze.jpg', names: { cs: 'Laguna', en: 'Lagoon' } },
-    { id: 'electric_blue', color: '#315f91', image: 'case-electric-blue.jpg', names: { cs: 'Hluboký oceán', en: 'Deep Ocean' } },
-    { id: 'midnight_black', color: '#1f1f1f', image: 'case-midnight-black.jpg', names: { cs: 'Půlnoční černá', en: 'Midnight Black' } }
+    { id: 'sun_spark', color: '#ffdf2c', image: 'case-sun-spark.jpg', names: { cs: 'Žlutá', en: 'Yellow' } },
+    { id: 'red_impulse', color: '#b8093b', image: 'case-red-impulse.jpg', names: { cs: 'Červená', en: 'Red' } },
+    { id: 'sage_calm', color: '#49b85f', image: 'case-sage-calm.jpg', names: { cs: 'Zelená', en: 'Green' } },
+    { id: 'mint_current', color: '#00b579', image: 'case-mint-current.jpg', names: { cs: 'Mátová', en: 'Mint' } },
+    { id: 'lagoon_breeze', color: '#00adee', image: 'case-lagoon-breeze.jpg', names: { cs: 'Světle modrá', en: 'Light Blue' } },
+    { id: 'electric_blue', color: '#01428d', image: 'case-electric-blue.jpg', names: { cs: 'Tmavě modrá', en: 'Dark Blue' } },
+    { id: 'modra_indigo', color: '#291769', image: 'case-modra-indigo.jpg', names: { cs: 'Indigo', en: 'Indigo' } },
+    { id: 'midnight_black', color: '#1f1f1f', image: 'case-midnight-black.jpg', names: { cs: 'Černá', en: 'Black' } }
   ];
   function product(id, image, extra) {
     var entry = { id: id, image: ASSET_ROOT + image, gallery: [ASSET_ROOT + image], available: false, price: null };
@@ -96,8 +97,7 @@
   // a cart. The consultation is ordered on /konzultace/ instead (`storefront: "consultation"`).
   var SERVICE_IDS = ['network_install_service'];
   var MEAL_VOUCHER_PRODUCT_IDS = ['pax_a920', 'android_tap_to_pay'];
-  // HUGO-1662 / HUGO-2599 — mirrors the API's DEFAULT_OFFERED_CASE_VARIANT (yellow, "Luční
-  // med"), which must be an in-stock colour. This is only what the shop PRE-SELECTS; the
+  // HUGO-1662 / HUGO-2599 — mirrors the API's DEFAULT_OFFERED_CASE_VARIANT (yellow, "Žlutá"), which must be an in-stock colour. This is only what the shop PRE-SELECTS; the
   // red fallback for stored orders without a colour lives server-side and never here. Which
   // colours are in stock is never hardcoded here: it arrives with the catalogue
   // (`caseVariants[].inStock`), and the API refuses a restocking colour at checkout.

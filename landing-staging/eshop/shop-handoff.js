@@ -15,7 +15,7 @@
     'android_tap_to_pay', 'tablet_ipad_11', 'tablet_galaxy_tab_a11_plus',
     'network_install_service'
   ];
-  var CASE_VARIANTS = ['red_impulse', 'mint_current', 'sage_calm', 'sun_spark', 'lagoon_breeze', 'electric_blue', 'midnight_black'];
+  var CASE_VARIANTS = ['red_impulse', 'mint_current', 'sage_calm', 'sun_spark', 'lagoon_breeze', 'electric_blue', 'modra_indigo', 'midnight_black'];
   // HUGO-2599 — a handoff that names no (or an unknown) colour gets the colour the shop
   // offers by default; pinned equal to shop-data's DEFAULT_CASE_VARIANT by a test.
   var DEFAULT_CASE_VARIANT = 'sun_spark';
