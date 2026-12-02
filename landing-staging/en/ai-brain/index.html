@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<!-- HUGO_STAGING_GATE (staging only) -->
+<meta name="robots" content="noindex, nofollow">
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NC3PW2KC');</script>
+<!-- End Google Tag Manager -->
+<script src="/hugo-ab.js"></script>
+<title>AI Brain: ask Hugo about your own numbers | Hugo</title>
+<meta name="description" content="Ask Hugo in your own words, in Czech or English, and get answers with numbers from your own venue. The free Piano Pilot app gives you a live view on your phone." />
+<meta name="theme-color" content="#14110D" />
+<link rel="icon" href="/assets/hugo-icon.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Hugo" />
+<meta property="og:title" content="AI Brain: ask Hugo about your own numbers" />
+<meta property="og:description" content="Ask in your own words and get answers with numbers from your own venue. A live phone view is free in the Piano Pilot app." />
+<link rel="canonical" href="https://hugopos.eu/en/ai-brain/" />
+<link rel="alternate" hreflang="cs" href="https://hugopos.eu/ai-brain/" />
+<link rel="alternate" hreflang="en" href="https://hugopos.eu/en/ai-brain/" />
+<link rel="alternate" hreflang="x-default" href="https://hugopos.eu/ai-brain/" />
+<meta property="og:url" content="https://hugopos.eu/en/ai-brain/" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:image" content="https://hugopos.eu/assets/og/og-en.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="AI Brain: ask Hugo about your own numbers | Hugo" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/sub.css" />
+<link rel="stylesheet" href="/assets/footer.css" />
+<style>
+  .br-hero{ padding:56px 0 64px; }
+  .br-grid{ display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .br-copy h1{ font-weight:800; font-variation-settings:"wdth" 90; font-size:clamp(38px,5vw,64px); line-height:.96; letter-spacing:-.03em; margin:14px 0 16px; }
+  .br-copy h1 em{ font-style:normal; font-weight:500; color:var(--muted); font-variation-settings:"wdth" 75; }
+  .brain-callouts{ display:grid; gap:16px; margin-top:28px; }
+  .callout{ display:flex; gap:14px; align-items:flex-start; padding:18px 20px; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); }
+  .callout .ico{ width:36px; height:36px; flex:0 0 36px; border-radius:12px; background:var(--cream-2); display:inline-flex; align-items:center; justify-content:center; }
+  .callout h2{ margin:0 0 4px; font-size:16px; font-weight:700; letter-spacing:-.01em; font-variation-settings:"wdth" 90; }
+  .callout p{ margin:0; color:var(--muted); font-size:14px; }
+  .brain-viz{ display:flex; align-items:flex-start; justify-content:center; }
+  .brain-chat{ width:100%; max-width:440px; display:flex; flex-direction:column; gap:22px; }
+  .bc-q{ align-self:stretch; text-align:right; background:#fff; border:1px solid var(--line); border-radius:20px; padding:16px 20px; color:#2A6FDB; font-weight:700; font-size:19px; line-height:1.3; letter-spacing:-.01em; box-shadow:0 8px 22px -16px rgba(20,17,13,.4); }
+  .bc-a{ font-size:18px; line-height:1.5; color:var(--ink-2); }
+  .bc-a p{ margin:0 0 16px; }
+  .bc-a p:last-child{ margin-bottom:0; }
+  .bc-a b{ color:var(--ink); font-weight:700; }
+  .bc-input{ margin-top:4px; display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--line); border-radius:18px; padding:8px 8px 8px 20px; box-shadow:0 8px 22px -16px rgba(20,17,13,.4); }
+  .bc-field{ flex:1; min-width:0; border:0; outline:0; background:transparent; font-family:var(--body); font-size:16px; color:var(--ink); padding:12px 0; }
+  .bc-field::placeholder{ color:var(--muted); }
+  .bc-star{ flex:0 0 auto; width:46px; height:46px; border:0; border-radius:14px; background:var(--yellow); color:var(--ink); display:inline-flex; align-items:center; justify-content:center; }
+  .bc-star svg{ width:22px; height:22px; }
+  .pk{ padding:8px 0 64px; }
+  .pk-card{ display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:40px; }
+  .pk-card h2{ font-weight:800; font-variation-settings:"wdth" 90; font-size:clamp(28px,3.4vw,40px); line-height:1.02; letter-spacing:-.03em; margin:12px 0 14px; }
+  .pk-card p{ color:var(--muted); margin:0 0 20px; }
+  .pk-list{ list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+  .pk-list li{ position:relative; padding:12px 16px 12px 40px; background:var(--cream-2); border-radius:14px; font-size:15px; color:var(--ink-2); }
+  .pk-list li::before{ content:""; position:absolute; left:16px; top:50%; width:10px; height:10px; margin-top:-5px; border-radius:50%; background:var(--yellow); }
+  .br-cta{ padding:0 0 64px; }
+  .br-cta .cta-band{ align-items:center; }
+  @media (max-width:860px){ .br-grid{ grid-template-columns:1fr; gap:32px; } .brain-chat{ max-width:none; } .pk-card{ grid-template-columns:1fr; gap:28px; padding:24px; } }
+</style>
+<script src="/hugo-i18n.js" defer></script>
+<script src="/hugo-nav.js" defer></script>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NC3PW2KC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- Shared top navigation with megamenu (HUGO-2629): one source for every templated page, labels in
+     i18n/_shared.mjs, the "Pro koho" columns from generator/segments.mjs (built by generator/nav.mjs).
+     Opened by hugo-nav.js; the stylesheet is linked here so it loads after the page's own nav rules. -->
+<link rel="stylesheet" href="/assets/nav.css" />
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="/en/" class="brand"><img src="/assets/hugo-icon.svg" alt="" width="28" height="28" /><span>Hugo</span></a>
+    <!-- Before the links in DOM order so Tab goes button → links; CSS `order` keeps it last visually. -->
+    <button class="nav-burger" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main menu">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger is-on" aria-expanded="false" aria-controls="nav-menu-product" data-nav-trigger>Product<svg class="nav-chev" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav-panel" id="nav-menu-product">
+          <div class="nav-cols">
+            <div class="nav-col">
+              <p class="nav-col-h">Features</p>
+              <a href="/en/#funkce-na-place"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M4 17a8 8 0 0 1 16 0zM12 9V6M9 6h6"/></svg></span><span>On the floor</span></a>
+              <a href="/en/#funkce-na-place"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span>Table map and mobile waiter</span></a>
+              <a href="/en/#funkce-sklad"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg></span><span>Stock and recipes</span></a>
+              <a href="/en/#funkce-penize"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h13v4M3 7v10a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1V9H5a2 2 0 0 1-2-2zM16.5 14h.01"/></svg></span><span>Money, end of day and export</span></a>
+              <a href="/en/eet/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21zM9 8h6M9 12h6"/></svg></span><span>EET 2.0</span></a>
+              <a href="/en/kitchen-display/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span>Kitchen display</span></a>
+              <a href="/en/ai-brain/" class="is-on" aria-current="page"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4l1.8 4.7 4.7 1.8-4.7 1.8L11 17l-1.8-4.7-4.7-1.8 4.7-1.8zM19 15v5M16.5 17.5h5"/></svg></span><span>AI Brain</span></a>
+            </div>
+            <div class="nav-col">
+              <p class="nav-col-h">Hardware</p>
+              <a href="/en/hardware/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M9 6h6M9 15h.01M12 15h.01M15 15h.01M9 18h.01M12 18h.01M15 18h.01"/></svg></span><span>Hugo 3-in-1 terminal</span></a>
+              <a href="/en/hardware/#tablety"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="13" height="16" rx="2"/><rect x="16" y="9" width="6" height="11" rx="1.5"/></svg></span><span>Phone and tablet</span></a>
+              <a href="/en/hardware/#prislusenstvi"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg></span><span>Printers and accessories</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="nav-menu-start" data-nav-trigger>How to start<svg class="nav-chev" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav-panel" id="nav-menu-start">
+          <div class="nav-cols">
+            <div class="nav-col">
+              <p class="nav-col-h">Get going</p>
+              <a href="/en/getting-started/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17M11 6h10M11 12h10M11 18h10"/></svg></span><span>Set-up step by step</span></a>
+              <a href="/en/getting-started/#navody"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3 5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5zM12 6.5v14"/></svg></span><span>Guides</span></a>
+              <a href="/en/getting-started/tap-to-pay/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5a5 5 0 0 1 0 7M10 6a9 9 0 0 1 0 12M14 3.5a13 13 0 0 1 0 17"/></svg></span><span>Tap to Pay on Android</span></a>
+              <a href="/en/eet/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21zM9 8h6M9 12h6"/></svg></span><span>EET 2.0</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="nav-menu-for" data-nav-trigger>Who it's for<svg class="nav-chev" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav-panel" id="nav-menu-for">
+          <div class="nav-cols">
+            <div class="nav-col">
+<p class="nav-col-h">Hospitality</p>
+<a href="/pro/stanky-a-trhy/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12v8h14v-8M3 9l2-5h14l2 5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20v-5h4v5"/></svg></span><span>Stalls and markets</span></a>
+<a href="/pro/kavarny/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg></span><span>Cafés and patisseries</span></a>
+<a href="/pro/bary/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-8 9zM12 13v7M8 20h8"/></svg></span><span>Bars and clubs</span></a>
+<a href="/pro/pivnice/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h10v11a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zM16 11h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M6 9a2.5 2.5 0 0 1 1.5-4.5 3.5 3.5 0 0 1 6-.5A2.7 2.7 0 0 1 16 9M9.5 12.5v5M12.5 12.5v5"/></svg></span><span>Pubs</span></a>
+<a href="/pro/restaurace/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-2.5 1-4 4-4 8v3h4"/></svg></span><span>Restaurants</span></a>
+<a href="/pro/food-trucky/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17H2V6h12v11H9M14 10h4l4 4v3h-2"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg></span><span>Food trucks</span></a>
+</div>
+<div class="nav-col">
+<p class="nav-col-h">Shops</p>
+<a href="/pro/maloobchod/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l1 13H4zM9 10V6a3 3 0 0 1 6 0v4"/></svg></span><span>Retail</span></a>
+<a href="/pro/potraviny/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18l-2 10H5zM8 10l3-6M16 10l-3-6M9 13v4M15 13v4"/></svg></span><span>Grocery stores</span></a>
+<a href="/pro/pekarny/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5A4 4 0 0 1 7 4h10a4 4 0 0 1 3 7.5V19a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM9 9l2 2M13 9l2 2"/></svg></span><span>Bakeries</span></a>
+<a href="/pro/moda/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3L3 6l2 5 2-1v11h10V10l2 1 2-5-5-3a4 4 0 0 1-8 0z"/></svg></span><span>Fashion, shoes and accessories</span></a>
+</div>
+<div class="nav-col">
+<p class="nav-col-h">Services</p>
+<a href="/pro/sluzby/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span>Services</span></a>
+<a href="/pro/salony-krasy/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8L20 19M8.5 16L20 5"/></svg></span><span>Hair and beauty salons</span></a>
+<a href="/pro/ordinace/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg></span><span>Clinics and health services</span></a>
+</div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="nav-menu-pricing" data-nav-trigger>Pricing<svg class="nav-chev" width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav-panel" id="nav-menu-pricing">
+          <div class="nav-cols">
+            <div class="nav-col">
+              <p class="nav-col-h">What it costs</p>
+              <a href="/en/pricing/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9zM8 8h.01"/></svg></span><span>Plans</span></a>
+              <a href="/en/compare/"><span class="nav-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M4 7h16M7 7l-3.5 7a3.5 3 0 0 0 7 0zM17 7l-3.5 7a3.5 3 0 0 0 7 0z"/></svg></span><span>Comparison with other tills</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="/en/#reference">Customers</a>
+      <a href="https://admin.hugopos.eu/login" target="_blank" rel="noopener" class="nav-admin" aria-label="Admin"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="nav-admin-label">Admin</span></a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang" id="langToggle"><a href="/ai-brain/" hreflang="cs" lang="cs" data-lang-link>CZ</a><a href="/en/ai-brain/" hreflang="en" lang="en" data-lang-link class="is-on" aria-current="true">EN</a></div>
+      <a href="https://admin.hugopos.eu/eet-check" target="_blank" rel="noopener" class="btn btn-primary">Start free</a>
+    </div>
+  </div>
+</header>
+
+
+<main>
+<section class="br-hero">
+  <div class="container br-grid">
+    <div class="br-copy">
+      <span class="eyebrow">Piano Brain &middot; AI chat about your venue</span>
+      <h1>Ask Hugo. <em>Get answers with your own numbers.</em></h1>
+      <p class="lead">Type a question the way you would say it, like &ldquo;How much did we make today?&rdquo; or &ldquo;What sold best this week?&rdquo;. Brain answers with numbers from your own data and adds simple marketing tips. No spreadsheets, no analyst.</p>
+      <div class="brain-callouts">
+        <div class="callout">
+          <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div><h2>Ask in your own words</h2><p>In Czech or English. &ldquo;What is the average bill?&rdquo; You get a straight answer with numbers.</p></div>
+        </div>
+        <div class="callout">
+          <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+          <div><h2>Your venue in your pocket</h2><p>The Piano Pilot app shows on your phone what is happening in the venue right now. Brain chat is built in.</p></div>
+        </div>
+        <div class="callout">
+          <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <div><h2>Assistant in the Admin</h2><p>In Hugo&rsquo;s web Admin the assistant understands your words. It finds what you need and helps you set it up.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="brain-viz">
+      <div class="brain-chat">
+        <div class="bc-q">How are we doing today compared to last Friday?</div>
+        <div class="bc-a"><p>So far today you have <b>18,450 Kč</b> from <b>74 bills</b>. At the same hour last Friday it was <b>16,200 Kč</b> from <b>69 bills</b>.</p><p>The average bill is <b>249 Kč</b>. Your top sellers are the <b>beef burger</b> and the <b>homemade lemonade</b>.</p><p>Card brought in <b>71%</b>, cash <b>29%</b>.</p></div>
+        <form class="bc-input" onsubmit="return false;">
+          <input class="bc-field" placeholder="What would you like to know?" readonly />
+          <span class="bc-star" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 17.3 6.2 20.8l1.6-6.6L2.6 9.8l6.8-.5L12 2.5z"/></svg>
+          </span>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pk">
+  <div class="container">
+    <div class="pk-card">
+      <div>
+        <span class="eyebrow">Venue in your pocket &middot; Piano Pilot</span>
+        <h2>A live view of your venue on your phone</h2>
+        <p>Piano Pilot is a mobile app from Piano Solutions, the same company behind Hugo. It shows what is happening in your venue without waiting for month-end. You can start for free.</p>
+        <a href="https://restauracevkapse.cz/" target="_blank" rel="noopener" class="btn btn-primary btn-lg">See Piano Pilot</a>
+      </div>
+      <ul class="pk-list">
+        <li>Today&rsquo;s revenue and its trend</li>
+        <li>Number of orders and average spend</li>
+        <li>Overview of open and closed accounts</li>
+        <li>Split by payment type</li>
+        <li>What sells best</li>
+        <li>Stock levels, with a warning before something runs out</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="br-cta">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Ready before the lunch rush.</h2>
+        <p>190 Kč a month <small class="vat">excl.&nbsp;VAT</small> with card payments through Hugo &middot; live in 5 minutes &middot; no card, no notice period.</p>
+      </div>
+      <div>
+        <a href="https://admin.hugopos.eu/eet-check" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Start free</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Shared footer (HUGO-2473): one source for every templated page, labels in i18n/_shared.mjs. -->
+<footer class="site-foot">
+  <div class="container">
+    <div class="site-foot-grid">
+      <div class="site-foot-brand">
+        <a href="/en/" class="site-foot-logo">
+          <img src="/assets/hugo-icon.svg" alt="" width="28" height="28" loading="lazy" />
+          <span>Hugo</span>
+        </a>
+        <p>The point-of-sale built around your menu and your customers &mdash; on a 3-in-1 terminal, a phone or a tablet. Not the other way around.</p>
+        <a href="mailto:hugo@piano.cz" class="site-foot-mail">hugo@piano.cz</a>
+      </div>
+      <nav class="site-foot-col" aria-label="Product">
+        <h2>Product</h2>
+        <a href="/en/">Home</a>
+        <a href="/en/getting-started/">How to start</a>
+        <a href="/en/compare/">Compare</a>
+        <a href="/en/pricing/">Pricing</a>
+        <a href="/en/hardware/">Hardware</a>
+        <a href="/en/kitchen-display/">Kitchen display</a>
+        <a href="/en/eet/">EET 2.0</a>
+      </nav>
+      <nav class="site-foot-col" aria-label="Support">
+        <h2>Support</h2>
+        <a href="mailto:hugo@piano.cz">hugo@piano.cz</a>
+        <a href="https://status.hugopos.eu" target="_blank" rel="noopener">Service status</a>
+        <a href="https://admin.hugopos.eu/login" target="_blank" rel="noopener">Sign in</a>
+      </nav>
+    </div>
+    <section class="site-foot-seg" id="pro-koho" aria-labelledby="pro-koho-h">
+      <h2 id="pro-koho-h">Who it's for</h2>
+      <div class="site-foot-seg-grid">
+<div class="site-foot-seg-col">
+<h3>Hospitality</h3>
+<a href="/pro/stanky-a-trhy/">Stalls and markets</a>
+<a href="/pro/kavarny/">Cafés and patisseries</a>
+<a href="/pro/bary/">Bars and clubs</a>
+<a href="/pro/pivnice/">Pubs</a>
+<a href="/pro/restaurace/">Restaurants</a>
+<a href="/pro/food-trucky/">Food trucks</a>
+<a href="/pro/bistra/">Bistros and fast food</a>
+<a href="/pro/catering/">Catering</a>
+<a href="/pro/hotely-a-penziony/">Hotels and guesthouses</a>
+</div>
+<div class="site-foot-seg-col">
+<h3>Shops</h3>
+<a href="/pro/maloobchod/">Retail</a>
+<a href="/pro/potraviny/">Grocery stores</a>
+<a href="/pro/pekarny/">Bakeries</a>
+<a href="/pro/moda/">Fashion, shoes and accessories</a>
+<a href="/pro/vinoteky/">Wine shops</a>
+<a href="/pro/dum-a-zahrada/">Home and garden</a>
+<a href="/pro/kvetinarstvi/">Florists</a>
+<a href="/pro/knihy-a-papirnictvi/">Books and stationery</a>
+<a href="/pro/trafiky/">Newsagents and tobacco</a>
+<a href="/pro/hracky-a-darky/">Toys, gifts and souvenirs</a>
+<a href="/pro/sport/">Sporting goods</a>
+<a href="/pro/elektronika/">Electronics</a>
+<a href="/pro/chovatelske-potreby/">Pet supplies</a>
+</div>
+<div class="site-foot-seg-col">
+<h3>Services</h3>
+<a href="/pro/sluzby/">Services</a>
+<a href="/pro/salony-krasy/">Hair and beauty salons</a>
+<a href="/pro/ordinace/">Clinics and health services</a>
+</div>
+      </div>
+    </section>
+    <div class="site-foot-bottom">
+      <div>&copy; 2026 Hugo &middot; a Czech product by Piano</div>
+      <div class="site-foot-legal">
+        <a href="/vseobecne-obchodni-podminky/">Terms &amp; conditions</a>
+        <a href="/vseobecne-obchodni-podminky/#cenik-sluzeb">Service rates</a>
+        <a href="https://piano.cz/gdpr/" target="_blank" rel="noopener">GDPR</a>
+        <a href="/ai-brain/" data-lang-link>Česky</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://api.nessie.works/api/widget/v1/chat.js" data-key="wc_Bsd9tIMLvdnRmzD233RHrxbn" async></script>
+</body>
+</html>

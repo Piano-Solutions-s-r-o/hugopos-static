@@ -1,0 +1,118 @@
+/* "Pro koho" segment pages (HUGO-2629) — templates/segment.html. Builds on sub.css (tokens, .btn,
+   .sec, .eyebrow, .lead) and the shared nav/footer; everything here is prefixed `seg-`. */
+
+.seg-hero{ padding:28px 0 56px; }
+.seg-crumbs{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:26px; font-size:14px; color:var(--muted); }
+.seg-crumbs a{ color:var(--ink-2); text-decoration:underline; text-underline-offset:3px; }
+.seg-crumbs a:hover{ color:var(--ink); }
+.seg-crumbs [aria-current]{ color:var(--ink); font-weight:600; }
+
+.seg-hero-grid{ display:grid; grid-template-columns:minmax(0,1.02fr) minmax(0,1fr); gap:56px; align-items:center; }
+.seg-hero h1{ font-weight:800; font-variation-settings:"wdth" 95; font-size:clamp(32px,4.4vw,58px); line-height:1.02; margin:14px 0 20px; }
+.seg-hero .lead{ max-width:56ch; }
+.seg-cta{ margin-top:28px; display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
+.seg-price{ font-size:14px; line-height:1.45; color:var(--muted); max-width:46ch; }
+
+/* Hero picture with the yellow hand-written sticker on it. */
+.seg-photo{ position:relative; margin:0; }
+.seg-photo-img{ display:block; width:100%; height:auto; aspect-ratio:4 / 3; border-radius:var(--radius-lg); object-fit:cover; background:var(--cream-2); box-shadow:0 30px 60px -34px rgba(20,17,13,.45); }
+/* The homepage hero cutout where a segment has no own photo: never cropped, no frame. */
+.seg-cutout{ display:block; width:100%; height:auto; aspect-ratio:1200 / 1070; object-fit:contain; filter:drop-shadow(0 26px 28px rgba(20,17,13,.2)); }
+.seg-sticker{
+  position:absolute; left:-22px; bottom:-18px; display:flex; flex-direction:column; gap:0; max-width:70%;
+  padding:14px 20px 15px; background:var(--yellow); color:var(--ink); border:2px solid var(--ink); border-radius:8px;
+  box-shadow:5px 5px 0 var(--ink); transform:rotate(-4deg);
+  font-family:"Segoe Print","Bradley Hand","Chalkboard SE","Marker Felt","Comic Neue",cursive; font-weight:700; font-size:clamp(20px,2.2vw,28px); line-height:1.15; letter-spacing:-.01em;
+}
+.seg-sticker span:last-child{ margin-left:.9em; }
+.seg-sticker-high + .seg-sticker{ top:-18px; bottom:auto; }
+/* Under the cutout, so it covers none of its screens. */
+.seg-cutout + .seg-sticker{ position:relative; left:auto; bottom:auto; width:max-content; max-width:calc(100% - 16px); margin:16px 0 0 8px; }
+
+.seg-h2{ font-weight:800; font-variation-settings:"wdth" 90; font-size:clamp(26px,3.2vw,40px); line-height:1.05; margin-bottom:28px; max-width:24ch; }
+
+/* Features */
+.seg-features{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.seg-features li{ background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:24px 24px 26px; }
+.seg-features h3{ font-weight:800; font-size:19px; line-height:1.15; margin-bottom:10px; }
+.seg-features p{ color:var(--ink-2); font-size:15.5px; line-height:1.5; }
+
+/* Steps */
+.seg-steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; counter-reset:none; }
+.seg-steps li{ position:relative; background:var(--cream); border:1px solid var(--line); border-radius:var(--radius-md); padding:24px 24px 26px; }
+.seg-step-n{ display:inline-grid; place-items:center; width:38px; height:38px; margin-bottom:14px; border-radius:50%; background:var(--yellow); color:var(--ink); font-family:var(--display); font-weight:800; font-size:18px; }
+.seg-steps h3{ font-weight:800; font-size:19px; line-height:1.15; margin-bottom:8px; }
+.seg-steps p{ color:var(--ink-2); font-size:15.5px; line-height:1.5; }
+
+/* "How simple it is" line under the three steps */
+.seg-how{ display:flex; align-items:center; flex-wrap:wrap; gap:14px 26px; margin-top:28px; }
+.seg-how p{ color:var(--ink-2); font-size:16.5px; line-height:1.5; max-width:62ch; }
+
+/* What you need and what it costs. The price paragraph gets no `display`: the service
+   script hides it with [hidden] when the catalogue has no price. */
+.seg-needs-title{ margin-bottom:14px; }
+.seg-needs-lead{ max-width:70ch; margin-bottom:28px; }
+.seg-needs{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.seg-need{ display:flex; flex-direction:column; gap:10px; min-width:0; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:24px 24px 22px; }
+.seg-need-img{ display:block; width:100%; height:auto; aspect-ratio:3 / 2; object-fit:contain; margin-bottom:4px; }
+.seg-need h3{ font-weight:800; font-size:19px; line-height:1.2; }
+.seg-need-why{ color:var(--ink-2); font-size:15.5px; line-height:1.5; }
+.seg-need-foot{ display:flex; flex-direction:column; align-items:flex-start; gap:10px; margin-top:auto; padding-top:14px; border-top:1px solid var(--line); }
+.seg-need-price{ font-family:var(--display); font-weight:700; font-size:17px; line-height:1.35; color:var(--ink); }
+.seg-need-price b{ display:block; font-weight:800; font-size:26px; line-height:1.15; }
+.seg-need-price span{ font-family:var(--body); font-weight:500; font-size:13.5px; color:var(--muted); }
+.seg-need-link{ font-weight:700; font-size:15px; color:var(--ink); text-decoration:underline; text-underline-offset:4px; }
+.seg-need-link::after{ content:" →"; }
+.seg-needs-end{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:22px 48px; margin-top:30px; }
+.seg-needs-notes{ flex:1 1 420px; display:flex; flex-direction:column; gap:8px; max-width:640px; color:var(--muted); font-size:14px; line-height:1.5; }
+.seg-needs-app{ color:var(--ink); font-weight:600; font-size:15.5px; }
+.seg-needs-actions{ display:flex; flex-wrap:wrap; gap:12px; }
+
+/* 190 Kč and EET, right before the hardware */
+.seg-eet-sec{ padding:56px 0 0; }
+.seg-eet{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:22px 40px; padding:36px 44px; background:var(--yellow); color:var(--ink); border-radius:var(--radius-lg); }
+.seg-eet > div{ flex:1 1 440px; }
+.seg-eet h2{ font-weight:800; font-variation-settings:"wdth" 90; font-size:clamp(26px,3.2vw,40px); line-height:1.05; margin-bottom:10px; }
+.seg-eet p{ max-width:62ch; color:var(--ink); font-size:16px; line-height:1.5; }
+
+/* Cards (related segments, hub list) */
+.seg-cards{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.seg-card{ display:flex; flex-direction:column; gap:8px; background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:22px 24px 24px; transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.seg-card:hover{ transform:translateY(-2px); border-color:rgba(20,17,13,.3); box-shadow:0 18px 30px -22px rgba(20,17,13,.4); }
+.seg-card h3{ font-weight:800; font-size:19px; line-height:1.15; }
+.seg-card h3::after{ content:" →"; color:var(--muted); font-weight:600; }
+.seg-card p{ color:var(--ink-2); font-size:14.5px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+
+/* FAQ */
+.seg-faq-wrap{ max-width:860px; }
+.seg-faq details{ border-top:1px solid var(--line); }
+.seg-faq details:last-child{ border-bottom:1px solid var(--line); }
+.seg-faq summary{ list-style:none; cursor:pointer; position:relative; padding:20px 44px 20px 0; font-family:var(--display); font-weight:700; font-size:18px; line-height:1.3; }
+.seg-faq summary::-webkit-details-marker{ display:none; }
+.seg-faq summary::after{ content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%); font-size:26px; font-weight:500; color:var(--muted); transition:transform .2s ease; }
+.seg-faq details[open] summary::after{ transform:translateY(-50%) rotate(45deg); }
+.seg-faq details p{ padding:0 44px 22px 0; color:var(--ink-2); font-size:16.5px; line-height:1.55; }
+
+/* Final call to action */
+.seg-final{ background:var(--ink); color:#fff; border-radius:var(--radius-lg); padding:38px 44px; display:flex; align-items:center; justify-content:space-between; gap:24px 40px; flex-wrap:wrap; }
+.seg-final h2{ font-weight:800; font-variation-settings:"wdth" 90; font-size:clamp(24px,2.8vw,36px); line-height:1.05; margin-bottom:8px; color:#fff; }
+.seg-final p{ color:rgba(255,255,255,.7); font-size:16px; max-width:58ch; }
+
+@media (max-width:1000px){
+  .seg-hero-grid{ grid-template-columns:1fr; gap:40px; }
+  .seg-photo{ max-width:640px; }
+  .seg-features, .seg-cards, .seg-needs{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:700px){
+  .seg-eet{ padding:28px 24px; border-radius:var(--radius-md); }
+  .seg-eet > div{ flex-basis:100%; }
+  .seg-eet .btn{ width:100%; justify-content:center; }
+  .seg-hero{ padding-bottom:40px; }
+  .seg-sticker{ left:10px; bottom:-30px; max-width:78%; padding:9px 15px 10px; font-size:18px; }
+  .seg-features, .seg-steps, .seg-cards, .seg-needs{ grid-template-columns:minmax(0,1fr); }
+  .seg-final{ padding:30px 26px; }
+  .seg-final .btn{ width:100%; white-space:normal; }
+  .seg-needs-notes{ flex-basis:100%; }
+  .seg-needs-actions{ width:100%; }
+  .seg-how .btn, .seg-needs-actions .btn{ width:100%; justify-content:center; white-space:normal; }
+}

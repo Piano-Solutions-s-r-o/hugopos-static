@@ -3,7 +3,7 @@
 
   var copy = {
     cs: {
-      navLinks: ['Produkt', 'AI & Brain', 'Spuštění', 'Ceník', 'E-shop', 'Reference'], startFree: 'Registrovat zdarma', cart: 'Košík',
+      navLinks: ['Produkt', 'AI Brain', 'Spuštění', 'Ceník', 'E-shop', 'Reference'], startFree: 'Registrovat zdarma', cart: 'Košík',
       heroEyebrow: 'Hugo hardware', heroTitle: 'Nejdřív si <span class="hl">vyber.</span><br><em>Účet doladíme potom.</em>',
       heroLead: 'Terminál objednáš jako v každém dobrém e-shopu. Po zaplacení už zbývá jen krůček — přihlásit se a doklikat pár údajů.',
       pickHardware: 'Vybrat hardware', needAdvice: 'Potřebuji poradit',
@@ -36,7 +36,7 @@
       viewOrders: 'Zobrazit moje objednávky',
       footerDescription: 'Pokladna postavená kolem tvého menu a tvých hostů, na terminálu 3\u00a0v\u00a01, telefonu i tabletu. Ne naopak.',
       footerHeadings: ['Produkt', 'Podpora'],
-      footerLinks: ['Zařízení', 'AI & Brain', 'Spuštění', 'Ceník', 'hugo@piano.cz', 'Stav služeb', 'Přihlásit se'],
+      footerLinks: ['Zařízení', 'AI Brain', 'Spuštění', 'Ceník', 'hugo@piano.cz', 'Stav služeb', 'Přihlásit se'],
       footerCopyright: '© 2026 Hugo · český produkt od Piana · <a href="mailto:hugo@piano.cz">hugo@piano.cz</a>',
       footerLegal: ['Všeobecné obchodní podmínky', 'Kontakt', 'GDPR', 'English', 'VOP e-shopu'],
       empty: 'Zatím je tu vzdušno.', unavailable: 'Cena je právě nedostupná', freeIncluded: 'V ceně terminálu',
@@ -49,7 +49,7 @@
       a11y: ['Hugo — domů', 'Hlavní navigace', 'Výhody nákupu', 'Barva obalu', 'Košík', 'Zavřít košík', 'Zavřít detail', 'Obsluha přijímá platbu kartou na žlutém terminálu Hugo']
     },
     en: {
-      navLinks: ['Product', 'AI & Brain', 'Setup', 'Pricing', 'E-shop', 'Customers'], startFree: 'Start free', cart: 'Bag',
+      navLinks: ['Product', 'AI Brain', 'Setup', 'Pricing', 'E-shop', 'Customers'], startFree: 'Start free', cart: 'Bag',
       heroEyebrow: 'Hugo hardware', heroTitle: 'Choose first.<br><em>Finish the account later.</em>',
       heroLead: 'Order your terminal like in any good online shop. After payment, there is only one small step left — sign in and confirm a few details.',
       pickHardware: 'Choose hardware', needAdvice: 'Help me choose',
@@ -82,7 +82,7 @@
       viewOrders: 'View my orders',
       footerDescription: 'The point-of-sale built around your menu and your customers — on a 3-in-1 terminal, a phone or a tablet. Not the other way around.',
       footerHeadings: ['Product', 'Support'],
-      footerLinks: ['Devices', 'AI & Brain', 'Getting started', 'Pricing', 'hugo@piano.cz', 'Service status', 'Sign in'],
+      footerLinks: ['Devices', 'AI Brain', 'Getting started', 'Pricing', 'hugo@piano.cz', 'Service status', 'Sign in'],
       footerCopyright: '© 2026 Hugo · a Czech product by Piano · <a href="mailto:hugo@piano.cz">hugo@piano.cz</a>',
       footerLegal: ['Terms & conditions', 'Contact', 'GDPR', 'Česky', 'Shop terms'],
       empty: 'Nothing here yet.', unavailable: 'Price is temporarily unavailable', freeIncluded: 'Included with terminal',

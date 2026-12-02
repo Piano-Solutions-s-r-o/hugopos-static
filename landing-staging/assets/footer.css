@@ -18,5 +18,16 @@
 .site-foot-legal{ display:flex; gap:8px 18px; flex-wrap:wrap; }
 .site-foot-bottom a{ color:var(--ink-2); }
 .site-foot-bottom a:hover{ color:var(--ink); }
+/* "Pro koho" — every segment page, grouped (HUGO-2629): compact multi-column small links. */
+.site-foot-seg{ margin:-20px 0 34px; padding-top:26px; border-top:1px solid var(--line); scroll-margin-top:90px; }
+.site-foot-seg h2{ font-family:var(--body); font-size:12px; line-height:1.45; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 14px; }
+.site-foot-seg-grid{ display:grid; grid-template-columns:1.2fr 1.6fr 1fr; gap:20px 32px; }
+.site-foot-seg-col{ column-width:150px; column-gap:20px; }
+.site-foot-seg-col h3{ column-span:all; }
+.site-foot-seg-col a{ break-inside:avoid; }
+.site-foot-seg-col h3{ font-family:var(--body); font-size:13px; line-height:1.45; font-weight:700; color:var(--ink); margin:0 0 6px; letter-spacing:0; }
+.site-foot-seg-col a{ display:block; padding:3px 0; color:var(--ink-2); font-size:13.5px; line-height:1.4; }
+.site-foot-seg-col a:hover{ color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
+@media (max-width: 700px){ .site-foot-seg-grid{ grid-template-columns:1fr; } }
 @media (max-width: 900px){ .site-foot-grid{ grid-template-columns:1fr 1fr; } .site-foot-brand{ grid-column:1 / -1; } }
 @media (max-width: 560px){ .site-foot-grid{ gap:24px 18px; margin-bottom:32px; } }
