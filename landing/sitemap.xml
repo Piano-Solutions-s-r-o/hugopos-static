@@ -97,6 +97,143 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/kuchynsky-displej/"/>
   </url>
   <url>
+    <loc>https://hugopos.eu/ai-brain/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/ai-brain/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hugopos.eu/en/ai-brain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/ai-brain/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/en/ai-brain/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/ai-brain/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hugopos.eu/en/ai-brain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/ai-brain/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/stanky-a-trhy/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/stanky-a-trhy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/stanky-a-trhy/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/kavarny/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/kavarny/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/kavarny/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/bary/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/bary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/bary/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/pivnice/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/pivnice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/pivnice/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/restaurace/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/restaurace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/restaurace/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/food-trucky/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/food-trucky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/food-trucky/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/bistra/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/bistra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/bistra/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/catering/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/catering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/catering/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/hotely-a-penziony/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/hotely-a-penziony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/hotely-a-penziony/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/maloobchod/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/maloobchod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/maloobchod/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/potraviny/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/potraviny/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/potraviny/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/pekarny/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/pekarny/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/pekarny/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/moda/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/moda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/moda/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/vinoteky/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/vinoteky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/vinoteky/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/dum-a-zahrada/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/dum-a-zahrada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/dum-a-zahrada/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/kvetinarstvi/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/kvetinarstvi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/kvetinarstvi/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/knihy-a-papirnictvi/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/knihy-a-papirnictvi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/knihy-a-papirnictvi/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/trafiky/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/trafiky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/trafiky/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/hracky-a-darky/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/hracky-a-darky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/hracky-a-darky/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/sport/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/sport/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/sport/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/elektronika/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/elektronika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/elektronika/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/chovatelske-potreby/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/chovatelske-potreby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/chovatelske-potreby/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/sluzby/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/sluzby/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/sluzby/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/salony-krasy/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/salony-krasy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/salony-krasy/"/>
+  </url>
+  <url>
+    <loc>https://hugopos.eu/pro/ordinace/</loc>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://hugopos.eu/pro/ordinace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hugopos.eu/pro/ordinace/"/>
+  </url>
+  <url>
     <loc>https://hugopos.eu/vseobecne-obchodni-podminky/</loc>
   </url>
   <url>

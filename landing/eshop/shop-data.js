@@ -8,15 +8,16 @@
   //
   // The terminal photo shown before a colour is chosen (cart line, catalogue image). It is
   // the in-stock default colour; the detail gallery follows the selected colour.
-  var TERMINAL_IMAGE = '../assets/eshop/case-red-impulse.jpg';
+  var TERMINAL_IMAGE = '../assets/eshop/case-sun-spark.jpg';
   var ASSET_ROOT = '../assets/eshop/';
   var caseVariants = [
-    { id: 'red_impulse', color: '#d93645', image: 'case-red-impulse.jpg', names: { cs: 'Rudý impuls', en: 'Red Impulse' } },
-    { id: 'mint_current', color: '#16b89d', image: 'case-mint-current.jpg', names: { cs: 'Mátový proud', en: 'Mint Current' } },
-    { id: 'sage_calm', color: '#58ad63', image: 'case-sage-calm.jpg', names: { cs: 'Šalvějový klid', en: 'Sage Calm' } },
-    { id: 'sun_spark', color: '#f2ca28', image: 'case-sun-spark.jpg', names: { cs: 'Luční med', en: 'Meadow Honey' } },
-    { id: 'lagoon_breeze', color: '#22a9cf', image: 'case-lagoon-breeze.jpg', names: { cs: 'Laguna', en: 'Lagoon' } },
-    { id: 'electric_blue', color: '#315f91', image: 'case-electric-blue.jpg', names: { cs: 'Hluboký oceán', en: 'Deep Ocean' } },
+    { id: 'sun_spark', color: '#ffdf2c', image: 'case-sun-spark.jpg', names: { cs: 'Luční med', en: 'Meadow Honey' } },
+    { id: 'red_impulse', color: '#b8093b', image: 'case-red-impulse.jpg', names: { cs: 'Rudý impuls', en: 'Red Impulse' } },
+    { id: 'sage_calm', color: '#49b85f', image: 'case-sage-calm.jpg', names: { cs: 'Šalvějový klid', en: 'Sage Calm' } },
+    { id: 'mint_current', color: '#00b579', image: 'case-mint-current.jpg', names: { cs: 'Mátový proud', en: 'Mint Current' } },
+    { id: 'lagoon_breeze', color: '#00adee', image: 'case-lagoon-breeze.jpg', names: { cs: 'Laguna', en: 'Lagoon' } },
+    { id: 'electric_blue', color: '#01428d', image: 'case-electric-blue.jpg', names: { cs: 'Hluboký oceán', en: 'Deep Ocean' } },
+    { id: 'modra_indigo', color: '#291769', image: 'case-modra-indigo.jpg', names: { cs: 'Indigo', en: 'Indigo' } },
     { id: 'midnight_black', color: '#1f1f1f', image: 'case-midnight-black.jpg', names: { cs: 'Půlnoční černá', en: 'Midnight Black' } }
   ];
   function product(id, image, extra) {
@@ -96,10 +97,11 @@
   // a cart. The consultation is ordered on /konzultace/ instead (`storefront: "consultation"`).
   var SERVICE_IDS = ['network_install_service'];
   var MEAL_VOUCHER_PRODUCT_IDS = ['pax_a920', 'android_tap_to_pay'];
-  // HUGO-1662 — mirrors the API default, which must be an in-stock colour. Which colours
-  // are in stock is never hardcoded here: it arrives with the catalogue
+  // HUGO-1662 / HUGO-2599 — mirrors the API's DEFAULT_OFFERED_CASE_VARIANT (yellow, "Luční med"), which must be an in-stock colour. This is only what the shop PRE-SELECTS; the
+  // red fallback for stored orders without a colour lives server-side and never here. Which
+  // colours are in stock is never hardcoded here: it arrives with the catalogue
   // (`caseVariants[].inStock`), and the API refuses a restocking colour at checkout.
-  var DEFAULT_CASE_VARIANT = 'red_impulse';
+  var DEFAULT_CASE_VARIANT = 'sun_spark';
   var CART_STORAGE_KEY = 'hugo-eshop-cart-v1';
   // The services storefront keeps its own cart so it never overwrites a hardware cart.
   var SERVICES_CART_STORAGE_KEY = 'hugo-eshop-cart-services-v1';
