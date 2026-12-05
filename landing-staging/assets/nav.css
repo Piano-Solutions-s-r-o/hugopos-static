@@ -25,6 +25,9 @@ header.nav .nav-links a.nav-admin{ gap:6px; }
 header.nav .nav-item{ position:relative; }
 header.nav .nav-panel{
   position:absolute; top:calc(100% + 8px); left:-12px; z-index:60; min-width:250px; max-width:calc(100vw - 32px);
+  /* The containing block is the narrow trigger item: without this the panel shrinks to the grid's
+     minimum (220px columns) and long labels such as "Ordinace a zdravotní služby" spill out. */
+  width:max-content;
   background:#fff; border:1px solid var(--line); border-radius:24px; padding:28px 30px 26px;
   box-shadow:0 34px 60px -30px rgba(20,17,13,.38), 0 2px 8px rgba(20,17,13,.06);
   /* Not just invisible: a closed panel near the right edge would still widen the page. */
@@ -45,7 +48,9 @@ header.nav .nav-col{ display:flex; flex-direction:column; gap:6px; }
 header.nav .nav-col-h{ margin:0 0 10px; font-family:var(--body); font-size:12px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
 header.nav .nav-panel a{
   display:flex; align-items:center; gap:13px; margin:0 -10px; padding:8px 14px 8px 10px; border-radius:14px; box-shadow:none;
-  font-size:15px; font-weight:500; line-height:1.3; color:var(--ink-2); white-space:nowrap;
+  font-size:15px; font-weight:500; line-height:1.3; color:var(--ink-2);
+  /* Legacy sub.css sets nowrap on every .nav-links a; a panel capped by max-width wraps instead. */
+  white-space:normal;
 }
 header.nav .nav-ic{ flex:0 0 auto; display:grid; place-items:center; width:38px; height:38px; border-radius:11px; background:var(--cream); color:var(--ink); transition:background .15s ease; }
 header.nav .nav-panel a:is(:hover, .is-on) .nav-ic{ background:var(--yellow); }
@@ -75,7 +80,7 @@ header.nav .nav-panel a.is-on{ background:var(--hl, #FFF3A8); color:var(--ink); 
   header.nav.menu-open .nav-links > a:last-child{ border-bottom:0; }
   header.nav.menu-open .nav-trigger.is-on{ font-weight:700; box-shadow:none; }
   header.nav.menu-open .nav-panel{
-    position:static; display:none; min-width:0; max-width:none; margin:0 !important; padding:2px 0 10px;
+    position:static; display:none; width:auto; min-width:0; max-width:none; margin:0 !important; padding:2px 0 10px;
     background:transparent; border:0; border-radius:0; box-shadow:none;
     animation:none;
     border-bottom:1px solid var(--line);
