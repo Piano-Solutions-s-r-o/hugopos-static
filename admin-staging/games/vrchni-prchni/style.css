@@ -1,0 +1,9 @@
+html, body { height: 100%; margin: 0; background: #fff; color: #535353; }
+body { display: flex; align-items: center; overflow: hidden; touch-action: manipulation; }
+body.inverted { filter: invert(1); }
+/* The filter does not reach the canvas behind <body>, so paint the night there too. */
+html:has(body.inverted) { background: #000; }
+#game-wrapper { width: 100%; }
+.runner-container { overflow: hidden; margin: 0 auto; position: relative; }
+.runner-canvas { image-rendering: pixelated; }
+.mute-icon { position: absolute; left: 8px; top: 8px; width: 33px; height: 27px; image-rendering: pixelated; cursor: pointer; z-index: 5; opacity: .8; }
