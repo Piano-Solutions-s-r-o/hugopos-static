@@ -83,6 +83,7 @@
      * @const
      */
     var DEFAULT_WIDTH = 600;
+    var DEFAULT_HEIGHT = 150;
 
     /**
      * Frames per second.
@@ -392,9 +393,16 @@
                 boxStyles.paddingLeft.length - 2));
 
             // The visible stretch of floor shrinks a little rather than dropping a whole zoom step.
+            var oldWidth = this.dimensions.WIDTH;
+            var oldZoom = Runner.zoom;
+            var oldRatio = this.pixelRatio;
+            this.pixelRatio = window.devicePixelRatio;
             this.dimensions.WIDTH = Math.floor(
                 (this.outerContainerEl.offsetWidth - padding * 2) / Runner.getZoom(this.outerContainerEl));
             this.dimensions.WIDTH = Math.min(DEFAULT_WIDTH, this.dimensions.WIDTH); //Arcade Mode
+            // Nothing to redraw, so do not pause the run: only the empty space around the game changed.
+            if (this.canvas && this.dimensions.WIDTH == oldWidth && Runner.zoom == oldZoom &&
+                this.pixelRatio == oldRatio) return;
             if (this.activated) {
                 this.setArcadeModeContainerScale();
             }
@@ -641,8 +649,11 @@
          * @param {Event} e
          */
         onKeyDown: function (e) {
-            // Prevent native page scrolling whilst tapping on mobile.
-            if (IS_MOBILE && this.playing) {
+            // Keep the game's own keys, and taps on mobile, from scrolling the page around the
+            // frame. Browser shortcuts such as Alt+Up are left alone.
+            var isGameKey = (Runner.keycodes.JUMP[e.keyCode] || Runner.keycodes.DUCK[e.keyCode]) &&
+                !e.ctrlKey && !e.altKey && !e.metaKey;
+            if (isGameKey || (IS_MOBILE && this.playing)) {
                 e.preventDefault();
             }
 
@@ -898,7 +909,9 @@
     var MIN_ZOOMED_WIDTH = 500;
     Runner.getZoom = function (outerEl) {
         var avail = Math.min(window.innerWidth, (outerEl && outerEl.offsetWidth) || window.innerWidth) - 16;
-        Runner.zoom = Math.max(1, Math.min(4, Math.floor(avail / MIN_ZOOMED_WIDTH)));
+        // The frame can be short as well as narrow; a zoom that does not fit would cut the game off.
+        var fitsHeight = Math.floor(window.innerHeight / DEFAULT_HEIGHT);
+        Runner.zoom = Math.max(1, Math.min(4, fitsHeight, Math.floor(avail / MIN_ZOOMED_WIDTH)));
         return Runner.zoom;
     };
 
